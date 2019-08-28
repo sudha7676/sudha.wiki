@@ -7,4 +7,9 @@
 
 **2.Yard ramp:**
     A yard ramp ,sometimes called mobile yard ramp or container ramp,is a movable metal ramp for loading and unloading of shopping containers and vehicle trailers,without the need for permanent docking bays
+
+
+
+**3.ULTRA:Robotic truck loading and unloading:**
+Advanced automation reaches shipping docks It combines a robotic arm, custom end of arm tool,vision system and articulating conveyors to quickly handle cases inside shipping truck.This eliminates the need for a person to work inside a dark,cramped trailer,improving overall ergonomics and workplace safety.
      
