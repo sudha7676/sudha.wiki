@@ -1,5 +1,7 @@
 # Gathering pertinent information
 ## Loading and unloading machine
+
+       Truck loading and unloading is a daily activity in many businesses.It is also a regular source of injuries to the drivers, workers, visitors .there have been numerous losses caused by improper loading and unloading practices .More losses stem from material falling off trucks and injuring drivers who are in close proximity to vehicles during loading or unloading operations.
 ### The existing solutions for the problems
 **1.A loading dock**:
      A loading dock is a recessed bay in a freight terminal or warehouse that allows for safe efficient loading and unloading of trucks .If product is moving in and out of a facility,there's a good chance it's happening by means of a loading dock.       
